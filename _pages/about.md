@@ -385,6 +385,17 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 
 # 📝 Publications 
 ## 📒 Selected publications
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv'2026</div><img src='images/robofl.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**RoboFL: Federated Expert Assembly for World Action Models**
+
+- **Rongyu Zhang**, Ruizhi Fan, Yunfan Lou, Hengyu Fang, Shenli Zheng, Chenrui Wu, Yili Jin, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
+- Arxiv<br><strong>(arxiv)</strong>, 2026.
+- [[Paper]](https://arxiv.org/pdf/2609.34968) [[Code] ![](https://img.shields.io/github/stars/RoyZry98/MoANT-Pytorch?style=social)](https://github.com/RoyZry98/MoANT-Pytorch)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoLM'2026</div><img src='images/moant.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 	
@@ -415,17 +426,6 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 - **Rongyu Zhang**, Menghang Dong, Yuan Zhang, Liang Heng, Xiaowei Chi, Gaole Dai, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
 - The AAAI Conference on Artificial Intelligence <br><strong>(AAAI)</strong>, 2026.
 - [[Paper]](https://arxiv.org/abs/2503.20384) [[Code] ![](https://img.shields.io/github/stars/RoyZry98/MoLe-VLA-Pytorch?style=social)](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML'2026</div><img src='images/mwm.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Mask World Model: Predicting What Matters for Robust Robot Policy Learning**
-
-- Yunfan Lou, Xiaowei Chi, Xiaojie Zhang, Zezhong Qian, Chengxuan Li, **Rongyu Zhang#**, Yaoxu Lyu, Guoyu Song, Chuyao Fu, Haoxuan Xu, Pengwei Wang, Shanghang Zhang
-- International Conference on Machine Learning<br><strong>(ICML)</strong>, 2026.
-- [[Paper]](https://arxiv.org/pdf/2604.19683) [[Code] ![](https://img.shields.io/github/stars/LYFCLOUDFAN/mask-world-model?style=social)](https://github.com/LYFCLOUDFAN/mask-world-model)
 </div>
 </div>
 
@@ -725,7 +725,7 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
     <venue1>arXiv'26</venue1><pt>RoboFL: Federated Expert Assembly for World Action Models</pt><br>
     <b>Rongyu Zhang</b><g>, Aosong Cheng, Gaole Dai, Yulin Luo, Jiaming Liu, Li Du, Huanrui Yang, Dan Wang, Leyuan Fang, Yuan Du, Shanghang Zhang</g> <br />
     <p>
-      <a href="https://arxiv.org/pdf/2605.17743" class="button-59">PDF</a>
+      <a href="https://arxiv.org/pdf/2609.34968" class="button-59">PDF</a>
       <a href="https://github.com/RoyZry98/" class="button-59">Code</a>
     </p>
   </li>
