@@ -392,7 +392,7 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 
 - **Rongyu Zhang**, Ruizhi Fan, Yunfan Lou, Hengyu Fang, Shenli Zheng, Chenrui Wu, Yili Jin, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
 - Arxiv<br><strong>(arxiv)</strong>, 2026.
-- [[Paper]](https://arxiv.org/pdf/2609.34968) [[Code] ![](https://img.shields.io/github/stars/RoyZry98/MoANT-Pytorch?style=social)](https://github.com/RoyZry98/MoANT-Pytorch)
+- [[Paper]](https://arxiv.org/pdf/2609.34968) [[Code] ![](https://img.shields.io/github/stars/RoyZry98/RoboFL-Pytorch?style=social)](https://github.com/RoyZry98/RoboFL-Pytorch)
 </div>
 </div>
 
