@@ -1059,7 +1059,7 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 - **T-MC** \| **T-C** \| **T-MM** \| **T-NNLS** \| **T-DSC** \| **T-COM** \| **T-CSVT** \| **IoT-J** \| **Network**
 
 #### Conference reviewer
-- **CVPR** 2025 2026 \| **ACMMM** 2024 2025 2026 \| **ICCV** 2023, 2025 \| **NeurIPS** 2025 \| **AAAI** 2026 \| **ICML** 2026  \| **ECCV** 2026 \| **ICLR** 2027
+- **CVPR** 2025 2026 \| **ACMMM** 2024 2025 2026 \| **ICCV** 2023, 2025 \| **NeurIPS** 2025 \| **AAAI** 2026 \| **ICML** 2026  \| **ECCV** 2026 \| **ICLR** 2027 \| **WWW** 2027
 
 <br>
 
