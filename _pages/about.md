@@ -296,7 +296,7 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 		<li><img src="images/nsfc.png" style="width: 20px;height: auto;display: inline-block;vertical-align: middle"> <strong>NSFC</strong> Youth Student Basic Research Program (Ph.D. 		Candidate)</li>
 		<li><img src="images/cast.png" style="width: 15px;height: auto;display: inline-block;vertical-align: middle"> <strong>CAST</strong> Young S&T Talents Support Doctoral Student 		Program</li>
       	<li><a href="https://scholar.google.com/citations?user=rRcc9eoAAAAJ&hl=zh-CN" target="_blank">
-  <img src="https://img.shields.io/badge/Google%20Scholar%20824%20Citations-9cf?logo=Google%20Scholar&labelColor=f6f6f6&style=flat" alt="Google Scholar Citations">
+  <img src="https://img.shields.io/badge/Google%20Scholar%20864%20Citations-9cf?logo=Google%20Scholar&labelColor=f6f6f6&style=flat" alt="Google Scholar Citations">
 </a></li>
 	<li><a href="https://github.com/RoyZry98" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-Stars%20350-9cf?logo=GitHub&labelColor=f6f6f6&color=EC707D&logoColor=000000&style=flat" alt="GitHub Stars">
@@ -339,6 +339,7 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 	  <div style="height:200px; width:100%; overflow:auto;">
 	    <h4>📌 We have several academic intern positions at HMI Lab (Peking University). We actively work on AI4Science and Embodied AI. If you like what we do, don't hesitate to contact me.</h4>
 		<p>[12.2026] 🏅 We were awarded <strong>The 15th "Challenge Cup" Chinese College Students' Entrepreneurship Plan Competition</strong>  — "Wing-Motion Smart Eye: Attitude Tracking and Full-Field Deformation Real-Time Solving System for Harsh Working Conditions" — <strong>First Prize</strong>.</p>
+		<p>[12.2026] 🎉 One paper <strong>RoboFL</strong> was accepted by <strong>ICLR 2027</strong> as first author.</p>  
 		<p>[10.2026] 💰 I was awarded with the <strong>National Scholarship</strong> from NJU.</p>
 		<p>[07.2026] 🎉 One paper <strong>MoANT</strong> was accepted by <strong>CoLM 2026</strong> as first author.</p>  
 		<p>[07.2026] 🎉 One paper <strong>RoboBench</strong> was accepted by <strong>ECCV 2026</strong>.</p> 
@@ -386,13 +387,13 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 
 # 📝 Publications 
 ## 📒 Selected publications
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv'2026</div><img src='images/robofl.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR'2027</div><img src='images/robofl.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **RoboFL: Federated Expert Assembly for World Action Models**
 
 - **Rongyu Zhang**, Ruizhi Fan, Yunfan Lou, Hengyu Fang, Shenli Zheng, Chenrui Wu, Yili Jin, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
-- Arxiv<br><strong>(arxiv)</strong>, 2026.
+- International Conference on Learning Representations<br><strong>(ICLR)</strong>, 2027.
 - [[Paper]](https://arxiv.org/pdf/2609.34968) [[Code] ![](https://img.shields.io/github/stars/RoyZry98/RoboFL-Pytorch?style=social)](https://github.com/RoyZry98/RoboFL-Pytorch)
 </div>
 </div>
@@ -464,6 +465,15 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
 </div>
 
 <ul id="publications">
+  <li first_authored=true category="Efficiency">
+    <venue>ICLR'27</venue><pt>RoboFL: Federated Expert Assembly for World Action Models</pt><br>
+    <b>Rongyu Zhang</b><g>, Ruizhi Fan, Yunfan Lou, Hengyu Fang, Shenli Zheng, Chenrui Wu, Yili Jin, Li Du, Dan Wang, Yuan Du, Shanghang Zhang</g> <br />
+    <p>
+      <a href="https://arxiv.org/pdf/2609.34968" class="button-59">PDF</a>
+      <a href="https://github.com/RoyZry98/RoboFL-Pytorch" class="button-59">Code</a>
+      <img src="https://img.shields.io/github/stars/RoyZry98/RoboFL-Pytorch?style=social" class="star-badge" alt="GitHub Stars">
+    </p>
+  </li>
   <li first_authored=true category="Efficiency">
     <venue>CoLM'26</venue><pt>MoANT: Mixture-of-Rank-One-Experts with semantic-aware Intuition for Multi-task Large Language Model Finetuning</pt><br>
     <b>Rongyu Zhang*</b><g>, Yijiang Liu*, Huanrui Yang*, Shenli Zheng, Chongkang Tan, Dan Wang, Yuan Du, Li Du, Shanghang Zhang</g> <br />
@@ -720,14 +730,6 @@ Feel free to reach out, or learn more from [My CV](assets/curriculum_vitae.pdf).
       <img src="https://img.shields.io/badge/CAS-Q2-blue">
       <a href="https://ieeexplore.ieee.org/abstract/document/10092911" class="button-59">PDF</a>
       <a href="https://github.com/RoyZry98" class="button-59">Code</a>
-    </p>
-  </li>
-  <li first_authored=true category="Efficiency">
-    <venue1>arXiv'26</venue1><pt>RoboFL: Federated Expert Assembly for World Action Models</pt><br>
-    <b>Rongyu Zhang</b><g>, Aosong Cheng, Gaole Dai, Yulin Luo, Jiaming Liu, Li Du, Huanrui Yang, Dan Wang, Leyuan Fang, Yuan Du, Shanghang Zhang</g> <br />
-    <p>
-      <a href="https://arxiv.org/pdf/2609.34968" class="button-59">PDF</a>
-      <a href="https://github.com/RoyZry98/" class="button-59">Code</a>
     </p>
   </li>
   <li first_authored=true category="Generalization">
